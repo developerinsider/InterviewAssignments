@@ -1,4 +1,12 @@
-# Interview Assignments
+<h1>
+  <a href="https://developerinsider.co/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/developerinsider/InterviewAssignments/HEAD/.github/banner-dark.png">
+      <img alt="Interview Assignments" src="https://raw.githubusercontent.com/developerinsider/InterviewAssignments/HEAD/.github/banner-light.png">
+    </picture>
+  </a>
+</h1>
+
 List of Interview Assignments of companies directly submitted by the Interviewee.
 
 **Disclaimer**: These solutions are for reference purpose only. Please, do not copy-paste it. Companies are smart enough to catch if you are cheating. If your solution got rejected due to this we're not responsible for it.
